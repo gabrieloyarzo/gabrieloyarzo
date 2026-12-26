@@ -14,11 +14,12 @@ Data engineer in healthcare, based in Osorno, Chile. I design and run the instit
 
 | Area | Tools |
 |---|---|
-| Data engineering | Airflow, dlt, dbt, Cube, Elementary, Power BI, polars |
-| Languages | Python, SQL, R, TypeScript, Java |
-| Databases | PostgreSQL, MySQL |
-| ERP and integration | SAP ECC (ISH, SD, FI), ABAP, SFTP |
-| Operations | Docker, Git, GitHub Actions, Grafana, Linux |
+| Ingestion and orchestration | dlt, Airflow |
+| Storage and modelling | PostgreSQL, dbt, dimensional modelling, medallion architecture |
+| Quality and monitoring | dbt tests, Elementary, Grafana |
+| Serving | Power BI, Cube |
+| Source systems | SAP ECC (ISH, SD, FI) |
+| Languages | Python, SQL |
 
 ## Experience
 
