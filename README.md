@@ -27,7 +27,7 @@ Data engineer in healthcare, based in Osorno, Chile. I design and run the instit
 
 ## Education and certifications
 
-- Civil Engineering in Computer Science (Ingeniería Civil en Informática), Universidad de Los Lagos, highest distinction, 2025
+- Civil Engineering in Computer Science (Ingeniería Civil en Informática), Universidad de Los Lagos, 2025
 - English: EF SET C2 · CEFR C1+
 
 ## Contact
