@@ -6,7 +6,8 @@ Data engineer in healthcare, based in Osorno, Chile. I design and run the instit
 
 - **Data warehouse:** medallion architecture and dimensional modelling over 12 internal and external sources, including SAP ECC and the clinical system (~262 million records).
 - **Pipelines:** daily load orchestrated with Airflow, dlt and dbt; 483 models and 2,969 data-quality tests, data ready before 07:00.
-- **Semantic layer:** 16 metrics in Cube shared by Power BI, 15 automated reports and a pilot of natural-language queries over MCP.
+- **Reporting:** 15 automated daily and weekly reports for 21 people, plus Power BI.
+- **Semantic layer (in progress):** building a Cube layer with the business areas to unify sales, episode and patient metrics.
 - **Integration:** ERP to Esenda for the Electronic Medical Bill (CME) with Chilean health insurers.
 
 ## Skills
