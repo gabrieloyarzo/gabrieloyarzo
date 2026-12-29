@@ -4,7 +4,7 @@ Data engineer in healthcare, based in Osorno, Chile. I design and run the instit
 
 ## What I work on
 
-- **Data warehouse:** medallion architecture and dimensional modelling over 12 internal and external sources, including SAP ECC, scheduling, emergency, physician-fee and budget systems (~262 million records).
+- **Data warehouse:** medallion architecture and dimensional modelling over 10 internal and external sources, including SAP ECC, scheduling, emergency, physician-fee and budget systems (~262 million records).
 - **Pipelines:** daily load orchestrated with Airflow, dlt and dbt; 483 models and 2,969 data-quality tests, data ready before 07:00.
 - **Reporting:** 15 automated daily and weekly reports for 21 people, plus Power BI.
 - **Semantic layer (in progress):** building a Cube layer with the business areas to unify sales, episode and patient metrics.
