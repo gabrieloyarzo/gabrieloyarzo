@@ -33,4 +33,4 @@ Data engineer in healthcare, based in Osorno, Chile. I design and run the instit
 
 ## Contact
 
-[gabrieloyarzo.dev](https://gabrieloyarzo.dev) · [LinkedIn](https://www.linkedin.com/in/gabriel-oyarzo-ram%C3%ADrez-463298274/) · [contacto@gabrieloyarzo.com](mailto:contacto@gabrieloyarzo.com)
+[gabrieloyarzo.dev](https://gabrieloyarzo.dev) · [LinkedIn](https://www.linkedin.com/in/gabrieloyarzo/) · [contacto@gabrieloyarzo.com](mailto:contacto@gabrieloyarzo.com)
